@@ -1,0 +1,15 @@
+{
+  "name": "piadas-chat",
+  "version": "1.0.0",
+  "description": "Agente de chat (Groq API) que conta piadas para a comunidade escolar",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
