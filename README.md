@@ -147,9 +147,3 @@ Este projeto foi desenvolvido para praticar conceitos como:
 - Boas práticas de desenvolvimento.
 
 ---
-
-## 👩‍💻 Desenvolvido por
-
-**Thainá Gomes Amaral**
-
-GitHub: https://github.com/dearthaina
