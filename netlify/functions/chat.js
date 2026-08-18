@@ -34,6 +34,9 @@ exports.handler = async (event) => {
   }
 
   const apiKey = process.env.GROQ_API_KEY;
+
+  console.log('GROQ_API_KEY existe?', !!apiKey);
+
   if (!apiKey) {
     return {
       statusCode: 500,
@@ -73,9 +76,17 @@ exports.handler = async (event) => {
 
     if (!response.ok) {
       const errText = await response.text();
+
+      console.error('STATUS GROQ:', response.status);
+      console.error('ERRO GROQ:', errText);
+
       return {
         statusCode: response.status,
-        body: JSON.stringify({ error: 'Erro na Groq API', details: errText }),
+        body: JSON.stringify({
+          error: 'Erro na Groq API',
+          status: response.status,
+          details: errText
+        }),
       };
     }
 
