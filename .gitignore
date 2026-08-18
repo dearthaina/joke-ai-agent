@@ -1,3 +1,6 @@
 node_modules/
-.env
 .netlify/
+.env
+.env.*
+!.env.example
+desktop.ini
